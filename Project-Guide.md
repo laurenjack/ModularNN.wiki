@@ -9,6 +9,14 @@ The network package contains the core SGD and backProp algorithms, as well as th
 
 ### Getting Started
 
+To run _tutorial_example.py_, either run it seamlessly from the free [PyCharm IDE](https://www.jetbrains.com/pycharm/) or:
+
+1. Start a bash terminal
+2. Enter the following: `export PYTHONPATH=$PYTHONPATH:/path/to/project/onyour/machine/ModularNN/`
+3. Change directory to the network package, `ModularNN/srcNN/network`
+4. Enter the following: `python tutorial_example.py`
+5. Don't expect to see anything until after the first epoch of training
+
 Before delving into the inner workings of ModularNN, I refer the reader to the file _tutorial_example.py_ This file will give the reader a feel for how to use ModularNN to train a network and is heavily commented with crucial info, i.e. go there **now!**
 
 ### The Network Factory
@@ -25,7 +33,7 @@ Take a look at the file [activations.py](https://github.com/laurenjack/ModularNN
 
 The super class Activation specifies the general contract for an activation function (technically all activations in a given layer). BackProp is a finicky algorithm to get right, so we get it right once in _network.py_. Specifying a class for each activation that implements it behavior in the network allows us to effortlessly implement and test new activations. Notice how this contract is used in the [feedforward](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/network.py#L21-L26) and [backProp](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/network.py#L62-L87) functions of _network.py_.
 
-Notice that each layer also has it's own optimiser. This was implemented because novel activation function such as Noisy-OR and Noisy-AND are likely to need their own learning rates. At this point it is worth taking a look at the [optimisers](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/optimizers.py)
+Notice that each layer also has it's own optimiser. This was implemented because novel activation function such as Noisy-OR and Noisy-AND are likely to need their own learning rates. Furthermore, these logical activations need a special version of sgd that keeps their weights and biases positive. At this point it is worth taking a look at the [optimisers](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/optimizers.py)
 
 ### Some important points:
 
