@@ -17,4 +17,10 @@ _network_factory.py_ can be found in the network package, and is responsible for
 
 [mix_network](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/network_factory.py#L8-L37)
 
+This function provides a simple way to create a fairly complicated network. For adding activation functions/optimisers, the user is referred to the factory methods within _network_factory.py_, the template provided by the current activations should be a good starting point.
+
+### Activations and Optimisers
+
+Take a look at the file [activations.py](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/activations.py)
+
 
