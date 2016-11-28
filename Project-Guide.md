@@ -15,6 +15,9 @@ Before delving into the inner workings of ModularNN, I refer the reader to the f
 
 _network_factory.py_ can be found in the network package, and is responsible for constructing all networks. The most important function in this file is _mix_network_, lets take a look at its signature:
 
+<div data-url="https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/network_factory.py#L8-L37">
+</div>
+
 [text](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/network_factory.py#L8-L37)
 
 
