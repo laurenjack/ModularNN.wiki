@@ -1,0 +1,12 @@
+### Motivation
+
+The purpose of ModularNN is to have an extremely flexible and simple project for prototyping new ideas in Neural Networks. It is built entirely in python, using little more than numpy. While this inhibits performance, it gives the user greater control to implement new NN features easily. This guide uses the noisy-OR and noisy-AND activations to demonstrate the workings of this project.
+
+### The Network Package
+
+The network package contains the core SGD and backProp algorithms, as well as the code for the activation functions, various optimisers and Dropout schemes. Of central importance are the files _network_runner.py_ and _network.py_. To summarise, the responsibility of _network.py_ if to maintain the state of the network and implement SGD and backProp, whilst the responsibility of _network_runner.py_ is to feed the network examples for training and keep track of the accuracy on the validation/test set.
+
+### Getting Started
+Before delving into the inner workings of ModularNN, I refer the reader to the file _tutorial_example.py_
+
+
