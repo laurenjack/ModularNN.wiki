@@ -7,6 +7,6 @@ The purpose of ModularNN is to have an extremely flexible and simple project for
 The network package contains the core SGD and backProp algorithms, as well as the code for the activation functions, various optimisers and Dropout schemes. Of central importance are the files _network_runner.py_ and _network.py_. To summarise, the responsibility of _network.py_ if to maintain the state of the network and implement SGD and backProp, whilst the responsibility of _network_runner.py_ is to feed the network examples for training and keep track of the accuracy on the validation/test set.
 
 ### Getting Started
-Before delving into the inner workings of ModularNN, I refer the reader to the file _tutorial_example.py_
+Before delving into the inner workings of ModularNN, I refer the reader to the file _tutorial_example.py_ This file will give the reader a feel for how to use ModularNN to train a network and is heavily commented with crucial info (i.e. go there **now**)
 
 
