@@ -23,6 +23,10 @@ This function provides a simple way to create a fairly complicated network. For 
 
 Take a look at the file [activations.py](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/activations.py)
 
-The super class Activation specifies the general contract for an activation function. BackProp is a finicky algorithm to get right, so we get it right once in _network.py_. Specifying a class for each activation that implements it behavior in the network allows us to effortlessly implement and test new activations. Notice how this contract is used in the [feedforward](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/network.py#) and [backProp] functions of _network.py_.
+The super class Activation specifies the general contract for an activation function (technically all activations in a given layer). BackProp is a finicky algorithm to get right, so we get it right once in _network.py_. Specifying a class for each activation that implements it behavior in the network allows us to effortlessly implement and test new activations. Notice how this contract is used in the [feedforward](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/network.py#L21-L26) and [backProp](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/network.py#L62-L87) functions of _network.py_.
+
+Notice that each layer also has it's own optimiser. This was implemented because novel activation function such as Noisy-OR and Noisy-AND are likely to need their own learning rates. At this point it is worth taking a look at the [optimisers](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/optimizers.py)
+
+ 
 
 
