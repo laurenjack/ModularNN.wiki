@@ -27,6 +27,10 @@ The super class Activation specifies the general contract for an activation func
 
 Notice that each layer also has it's own optimiser. This was implemented because novel activation function such as Noisy-OR and Noisy-AND are likely to need their own learning rates. At this point it is worth taking a look at the [optimisers](https://github.com/laurenjack/ModularNN/blob/master/srcNN/network/optimizers.py)
 
+### Some important points:
+
+* At this point, the only final layer activations that should be used are _linear_ and _softmax_ outputs. If you use a _linear_ final layer, the cost function is effectively quadratic. If you use a _softmax_ final layer, the cost function is effectively the cross-entropy cost function. Using say _Noisy-AND_ in the last layer will still work, but the effective cost function would be something else entirely. I intend to remedy this soon.
+
  
 
 
